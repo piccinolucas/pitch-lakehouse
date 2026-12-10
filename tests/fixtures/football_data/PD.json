@@ -1,0 +1,92 @@
+{
+  "matches": [
+    {
+      "id": 1,
+      "utcDate": "2026-11-01T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 14,
+      "lastUpdated": "2026-11-01T22:10:00Z",
+      "season": {
+        "startDate": "2026-08-15"
+      },
+      "homeTeam": {
+        "name": "Real Madrid CF"
+      },
+      "awayTeam": {
+        "name": "FC Barcelona"
+      },
+      "score": {
+        "fullTime": {
+          "home": 2,
+          "away": 1
+        }
+      }
+    },
+    {
+      "id": 2,
+      "utcDate": "2026-11-08T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 14,
+      "lastUpdated": "2026-11-08T22:10:00Z",
+      "season": {
+        "startDate": "2026-08-15"
+      },
+      "homeTeam": {
+        "name": "FC Barcelona"
+      },
+      "awayTeam": {
+        "name": "Atlético de Madrid"
+      },
+      "score": {
+        "fullTime": {
+          "home": 0,
+          "away": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "utcDate": "2026-11-15T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 14,
+      "lastUpdated": "2026-11-15T22:10:00Z",
+      "season": {
+        "startDate": "2026-08-15"
+      },
+      "homeTeam": {
+        "name": "Atlético de Madrid"
+      },
+      "awayTeam": {
+        "name": "Real Madrid CF"
+      },
+      "score": {
+        "fullTime": {
+          "home": 1,
+          "away": 3
+        }
+      }
+    },
+    {
+      "id": 4,
+      "utcDate": "2026-11-29T20:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 14,
+      "lastUpdated": "2026-11-29T22:10:00Z",
+      "season": {
+        "startDate": "2026-08-15"
+      },
+      "homeTeam": {
+        "name": "Real Madrid CF"
+      },
+      "awayTeam": {
+        "name": "Atlético de Madrid"
+      },
+      "score": {
+        "fullTime": {
+          "home": null,
+          "away": null
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "team_id": 0,
+    "team_name": "Morocco",
+    "lineup": [
+      {
+        "player_id": 77,
+        "player_name": "Youssef En-Nesyri",
+        "player_nickname": null,
+        "jersey_number": 10,
+        "country": {
+          "id": 1,
+          "name": "Morocco"
+        }
+      }
+    ]
+  },
+  {
+    "team_id": 1,
+    "team_name": "Portugal",
+    "lineup": [
+      {
+        "player_id": 7,
+        "player_name": "Cristiano Ronaldo dos Santos Aveiro",
+        "player_nickname": "Cristiano Ronaldo",
+        "jersey_number": 10,
+        "country": {
+          "id": 1,
+          "name": "Portugal"
+        }
+      },
+      {
+        "player_id": 8,
+        "player_name": "Bruno Miguel Borges Fernandes",
+        "player_nickname": "Bruno Fernandes",
+        "jersey_number": 11,
+        "country": {
+          "id": 1,
+          "name": "Portugal"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "team_id": 0,
+    "team_name": "Argentina",
+    "lineup": [
+      {
+        "player_id": 5503,
+        "player_name": "Lionel Andrés Messi Cuccittini",
+        "player_nickname": "Lionel Messi",
+        "jersey_number": 10,
+        "country": {
+          "id": 1,
+          "name": "Argentina"
+        }
+      },
+      {
+        "player_id": 4,
+        "player_name": "Ángel Fabián Di María Hernández",
+        "player_nickname": "Ángel Di María",
+        "jersey_number": 11,
+        "country": {
+          "id": 1,
+          "name": "Argentina"
+        }
+      }
+    ]
+  },
+  {
+    "team_id": 1,
+    "team_name": "France",
+    "lineup": [
+      {
+        "player_id": 3009,
+        "player_name": "Kylian Mbappé Lottin",
+        "player_nickname": "Kylian Mbappé",
+        "jersey_number": 10,
+        "country": {
+          "id": 1,
+          "name": "France"
+        }
+      },
+      {
+        "player_id": 9,
+        "player_name": "Olivier Giroud",
+        "player_nickname": null,
+        "jersey_number": 11,
+        "country": {
+          "id": 1,
+          "name": "France"
+        }
+      }
+    ]
+  }
+]

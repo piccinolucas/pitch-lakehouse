@@ -1,0 +1,128 @@
+[
+  {
+    "id": "m-1",
+    "period": 1,
+    "minute": 42,
+    "second": 0,
+    "type": {
+      "id": 16,
+      "name": "Shot"
+    },
+    "team": {
+      "id": 1,
+      "name": "Morocco"
+    },
+    "player": {
+      "id": 77,
+      "name": "Youssef En-Nesyri"
+    },
+    "position": {
+      "id": 23,
+      "name": "Center Forward"
+    },
+    "location": [
+      113.0,
+      37.5
+    ],
+    "play_pattern": {
+      "id": 1,
+      "name": "Regular Play"
+    },
+    "shot": {
+      "statsbomb_xg": 0.2654,
+      "outcome": {
+        "name": "Goal"
+      },
+      "body_part": {
+        "name": "Right Foot"
+      },
+      "technique": {
+        "name": "Normal"
+      }
+    }
+  },
+  {
+    "id": "m-2",
+    "period": 2,
+    "minute": 51,
+    "second": 0,
+    "type": {
+      "id": 16,
+      "name": "Shot"
+    },
+    "team": {
+      "id": 1,
+      "name": "Portugal"
+    },
+    "player": {
+      "id": 7,
+      "name": "Cristiano Ronaldo dos Santos Aveiro"
+    },
+    "position": {
+      "id": 23,
+      "name": "Center Forward"
+    },
+    "location": [
+      102.0,
+      45.0
+    ],
+    "play_pattern": {
+      "id": 1,
+      "name": "Regular Play"
+    },
+    "shot": {
+      "statsbomb_xg": 0.0532,
+      "outcome": {
+        "name": "Off T"
+      },
+      "body_part": {
+        "name": "Right Foot"
+      },
+      "technique": {
+        "name": "Normal"
+      }
+    }
+  },
+  {
+    "id": "m-3",
+    "period": 2,
+    "minute": 90,
+    "second": 0,
+    "type": {
+      "id": 16,
+      "name": "Shot"
+    },
+    "team": {
+      "id": 1,
+      "name": "Portugal"
+    },
+    "player": {
+      "id": 8,
+      "name": "Bruno Miguel Borges Fernandes"
+    },
+    "position": {
+      "id": 23,
+      "name": "Center Forward"
+    },
+    "location": [
+      99.0,
+      30.0
+    ],
+    "play_pattern": {
+      "id": 1,
+      "name": "Regular Play"
+    },
+    "shot": {
+      "statsbomb_xg": 0.0611,
+      "outcome": {
+        "name": "Post"
+      },
+      "body_part": {
+        "name": "Right Foot"
+      },
+      "technique": {
+        "name": "Normal"
+      }
+    }
+  }
+]

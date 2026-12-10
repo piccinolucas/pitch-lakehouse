@@ -1,0 +1,350 @@
+[
+  {
+    "id": "p-1",
+    "period": 1,
+    "minute": 1,
+    "type": {
+      "id": 30,
+      "name": "Pass"
+    },
+    "team": {
+      "name": "Argentina"
+    }
+  },
+  {
+    "id": "s-1",
+    "period": 1,
+    "minute": 23,
+    "second": 0,
+    "type": {
+      "id": 16,
+      "name": "Shot"
+    },
+    "team": {
+      "id": 1,
+      "name": "Argentina"
+    },
+    "player": {
+      "id": 5503,
+      "name": "Lionel Andrés Messi Cuccittini"
+    },
+    "position": {
+      "id": 23,
+      "name": "Center Forward"
+    },
+    "location": [
+      108.0,
+      40.0
+    ],
+    "play_pattern": {
+      "id": 1,
+      "name": "Regular Play"
+    },
+    "shot": {
+      "statsbomb_xg": 0.7835,
+      "outcome": {
+        "name": "Goal"
+      },
+      "body_part": {
+        "name": "Right Foot"
+      },
+      "technique": {
+        "name": "Normal"
+      }
+    }
+  },
+  {
+    "id": "s-2",
+    "period": 1,
+    "minute": 36,
+    "second": 0,
+    "type": {
+      "id": 16,
+      "name": "Shot"
+    },
+    "team": {
+      "id": 1,
+      "name": "Argentina"
+    },
+    "player": {
+      "id": 4,
+      "name": "Ángel Fabián Di María Hernández"
+    },
+    "position": {
+      "id": 23,
+      "name": "Center Forward"
+    },
+    "location": [
+      110.5,
+      33.2
+    ],
+    "play_pattern": {
+      "id": 1,
+      "name": "Regular Play"
+    },
+    "shot": {
+      "statsbomb_xg": 0.4101,
+      "outcome": {
+        "name": "Goal"
+      },
+      "body_part": {
+        "name": "Right Foot"
+      },
+      "technique": {
+        "name": "Normal"
+      }
+    }
+  },
+  {
+    "id": "s-3",
+    "period": 2,
+    "minute": 80,
+    "second": 0,
+    "type": {
+      "id": 16,
+      "name": "Shot"
+    },
+    "team": {
+      "id": 1,
+      "name": "France"
+    },
+    "player": {
+      "id": 3009,
+      "name": "Kylian Mbappé Lottin"
+    },
+    "position": {
+      "id": 23,
+      "name": "Center Forward"
+    },
+    "location": [
+      108.0,
+      40.0
+    ],
+    "play_pattern": {
+      "id": 1,
+      "name": "Regular Play"
+    },
+    "shot": {
+      "statsbomb_xg": 0.7835,
+      "outcome": {
+        "name": "Goal"
+      },
+      "body_part": {
+        "name": "Right Foot"
+      },
+      "technique": {
+        "name": "Normal"
+      }
+    }
+  },
+  {
+    "id": "s-4",
+    "period": 2,
+    "minute": 81,
+    "second": 0,
+    "type": {
+      "id": 16,
+      "name": "Shot"
+    },
+    "team": {
+      "id": 1,
+      "name": "France"
+    },
+    "player": {
+      "id": 3009,
+      "name": "Kylian Mbappé Lottin"
+    },
+    "position": {
+      "id": 23,
+      "name": "Center Forward"
+    },
+    "location": [
+      101.3,
+      47.9
+    ],
+    "play_pattern": {
+      "id": 1,
+      "name": "Regular Play"
+    },
+    "shot": {
+      "statsbomb_xg": 0.1212,
+      "outcome": {
+        "name": "Goal"
+      },
+      "body_part": {
+        "name": "Right Foot"
+      },
+      "technique": {
+        "name": "Normal"
+      }
+    }
+  },
+  {
+    "id": "s-5",
+    "period": 3,
+    "minute": 108,
+    "second": 0,
+    "type": {
+      "id": 16,
+      "name": "Shot"
+    },
+    "team": {
+      "id": 1,
+      "name": "Argentina"
+    },
+    "player": {
+      "id": 5503,
+      "name": "Lionel Andrés Messi Cuccittini"
+    },
+    "position": {
+      "id": 23,
+      "name": "Center Forward"
+    },
+    "location": [
+      116.2,
+      39.1
+    ],
+    "play_pattern": {
+      "id": 1,
+      "name": "Regular Play"
+    },
+    "shot": {
+      "statsbomb_xg": 0.3555,
+      "outcome": {
+        "name": "Goal"
+      },
+      "body_part": {
+        "name": "Right Foot"
+      },
+      "technique": {
+        "name": "Normal"
+      }
+    }
+  },
+  {
+    "id": "s-6",
+    "period": 2,
+    "minute": 60,
+    "second": 0,
+    "type": {
+      "id": 16,
+      "name": "Shot"
+    },
+    "team": {
+      "id": 1,
+      "name": "France"
+    },
+    "player": {
+      "id": 9,
+      "name": "Olivier Giroud"
+    },
+    "position": {
+      "id": 23,
+      "name": "Center Forward"
+    },
+    "location": [
+      104.0,
+      38.0
+    ],
+    "play_pattern": {
+      "id": 1,
+      "name": "Regular Play"
+    },
+    "shot": {
+      "statsbomb_xg": 1.7,
+      "outcome": {
+        "name": "Saved"
+      },
+      "body_part": {
+        "name": "Right Foot"
+      },
+      "technique": {
+        "name": "Normal"
+      }
+    }
+  },
+  {
+    "id": "s-7",
+    "period": 5,
+    "minute": 121,
+    "second": 0,
+    "type": {
+      "id": 16,
+      "name": "Shot"
+    },
+    "team": {
+      "id": 1,
+      "name": "Argentina"
+    },
+    "player": {
+      "id": 5503,
+      "name": "Lionel Andrés Messi Cuccittini"
+    },
+    "position": {
+      "id": 23,
+      "name": "Center Forward"
+    },
+    "location": [
+      108.0,
+      40.0
+    ],
+    "play_pattern": {
+      "id": 1,
+      "name": "Regular Play"
+    },
+    "shot": {
+      "statsbomb_xg": 0.7835,
+      "outcome": {
+        "name": "Goal"
+      },
+      "body_part": {
+        "name": "Right Foot"
+      },
+      "technique": {
+        "name": "Normal"
+      }
+    }
+  },
+  {
+    "id": "s-1",
+    "period": 1,
+    "minute": 23,
+    "second": 0,
+    "type": {
+      "id": 16,
+      "name": "Shot"
+    },
+    "team": {
+      "id": 1,
+      "name": "Argentina"
+    },
+    "player": {
+      "id": 5503,
+      "name": "Lionel Andrés Messi Cuccittini"
+    },
+    "position": {
+      "id": 23,
+      "name": "Center Forward"
+    },
+    "location": [
+      108.0,
+      40.0
+    ],
+    "play_pattern": {
+      "id": 1,
+      "name": "Regular Play"
+    },
+    "shot": {
+      "statsbomb_xg": 0.7835,
+      "outcome": {
+        "name": "Goal"
+      },
+      "body_part": {
+        "name": "Right Foot"
+      },
+      "technique": {
+        "name": "Normal"
+      }
+    }
+  }
+]
