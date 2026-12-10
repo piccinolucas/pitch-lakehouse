@@ -1,0 +1,19 @@
+table: gold.shot_map
+description: Every non-shoot-out shot with location and xG, ready to plot on a pitch.
+keys: [event_id]
+columns:
+  event_id:   {type: string}
+  match_id:   {type: int64}
+  match_date: {type: date}
+  team:       {type: string}
+  opponent:   {type: string}
+  player:     {type: string}
+  minute:     {type: int64}
+  x:          {type: float64}
+  y:          {type: float64}
+  xg:         {type: float64}
+  outcome:    {type: string}
+  body_part:  {type: string}
+  is_goal:    {type: bool}
+dataset_checks:
+  - {type: unique, columns: [event_id]}

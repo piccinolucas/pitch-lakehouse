@@ -1,0 +1,17 @@
+table: gold.player_shooting
+description: >
+  Shooting profile per player across all loaded matches (no shoot-outs):
+  volume, quality (xG per shot) and finishing (goals minus xG).
+keys: [player_id, team]
+columns:
+  player_id:      {type: int64}
+  player:         {type: string}
+  team:           {type: string}
+  matches:        {type: int64}
+  shots:          {type: int64}
+  goals:          {type: int64}
+  xg:             {type: float64}
+  xg_per_shot:    {type: float64}
+  goals_minus_xg: {type: float64, doc: Positive = finished above expectation}
+dataset_checks:
+  - {type: unique, columns: [player_id, team]}

@@ -1,0 +1,19 @@
+table: gold.team_xg_by_match
+description: >
+  Per team and match: shots, goals and expected goals (xG), excluding penalty
+  shoot-outs. goals - xg shows over/under-performance.
+keys: [match_id, team]
+columns:
+  match_id:         {type: int64}
+  match_date:       {type: date}
+  competition_name: {type: string}
+  stage:            {type: string}
+  team:             {type: string}
+  opponent:         {type: string}
+  shots:            {type: int64}
+  goals:            {type: int64}
+  xg:               {type: float64}
+  xg_per_shot:      {type: float64}
+dataset_checks:
+  - {type: unique, columns: [match_id, team]}
+  - {type: relationship, columns: [match_id], to: silver.matches}

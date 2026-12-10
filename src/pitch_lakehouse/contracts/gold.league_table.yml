@@ -1,0 +1,20 @@
+table: gold.league_table
+description: >
+  League standings computed from finished football-data.org matches
+  (3 points per win, 1 per draw). Recomputed on every refresh.
+keys: [competition, season_start, team]
+columns:
+  competition:   {type: string}
+  season_start:  {type: int64}
+  position:      {type: int64}
+  team:          {type: string}
+  played:        {type: int64}
+  won:           {type: int64}
+  drawn:         {type: int64}
+  lost:          {type: int64}
+  goals_for:     {type: int64}
+  goals_against: {type: int64}
+  goal_diff:     {type: int64}
+  points:        {type: int64}
+dataset_checks:
+  - {type: unique, columns: [competition, season_start, team]}
