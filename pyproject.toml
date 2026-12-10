@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pitch-lakehouse"
+version = "0.1.0"
+description = "Medallion lakehouse for football data on Delta Lake, with Polars and Spark engines."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Lucas Romaniello Piccino" }]
+dependencies = [
+  "polars>=1.20",
+  "deltalake>=0.25",
+  "pyarrow>=16",
+  "pyyaml>=6",
+  "requests>=2.31",
+]
+
+[project.optional-dependencies]
+spark = ["pyspark==3.5.3", "delta-spark==3.2.1"]
+mcp = ["mcp>=2"]
+charts = ["matplotlib>=3.8"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+pitch = "pitch_lakehouse.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pitch_lakehouse"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
