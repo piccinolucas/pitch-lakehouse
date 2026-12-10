@@ -1,0 +1,28 @@
+table: silver.matches
+source: bronze.statsbomb_matches
+description: >
+  One row per match from StatsBomb Open Data, with final score and metadata.
+keys: [match_id]
+zorder_by: [match_date]
+columns:
+  match_id:         {type: int64,  doc: StatsBomb match identifier}
+  competition_id:   {type: int64,  doc: StatsBomb competition identifier}
+  season_id:        {type: int64,  doc: StatsBomb season identifier}
+  competition_name: {type: string, doc: "e.g. FIFA World Cup"}
+  season_name:      {type: string, doc: "e.g. 2022"}
+  match_date:       {type: date,   doc: Local match date}
+  stage:            {type: string, doc: "Competition stage, e.g. Group Stage, Final"}
+  home_team:        {type: string}
+  away_team:        {type: string}
+  home_score:       {type: int64,  doc: Goals in regular + extra time (no shoot-out)}
+  away_score:       {type: int64}
+  last_updated:     {type: timestamp, doc: Last update of the match in the source}
+row_checks:
+  - name: scores_not_negative
+    expr: "home_score >= 0 AND away_score >= 0"
+  - name: different_teams
+    expr: "home_team <> away_team"
+dataset_checks:
+  - {type: unique, columns: [match_id]}
+  - {type: not_null, column: match_date}
+  - {type: row_count_min, value: 1}

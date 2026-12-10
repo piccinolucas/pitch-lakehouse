@@ -1,0 +1,23 @@
+table: silver.players
+source: bronze.statsbomb_players
+description: >
+  Player dimension from StatsBomb lineups. One row per player and team
+  (a player can appear for club and country in different competitions).
+  `nickname` is the name fans use; `player_name` is the legal name in events.
+keys: [player_id, team]
+# a player appears once per match and the spelling can change between matches:
+# keep the row from the latest one
+# un jugador aparece una vez por partido y el nombre puede cambiar entre partidos:
+# se queda la fila del más reciente
+order_by: match_date
+columns:
+  player_id:     {type: int64}
+  team:          {type: string}
+  player_name:   {type: string, doc: Legal name as used in StatsBomb events}
+  nickname:      {type: string, doc: "Common name, e.g. Lionel Messi. NULL when it equals the legal name"}
+  country:       {type: string}
+  jersey_number: {type: int64}
+  match_date:    {type: date, doc: Date of the latest match the row was taken from}
+dataset_checks:
+  - {type: unique, columns: [player_id, team]}
+  - {type: not_null, column: player_name}

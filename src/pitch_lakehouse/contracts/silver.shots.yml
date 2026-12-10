@@ -1,0 +1,41 @@
+table: silver.shots
+source: bronze.statsbomb_shots
+description: >
+  One row per shot (StatsBomb event of type Shot), with pitch location and the
+  StatsBomb expected-goals (xG) value. Pitch is 120 x 80; attacking left to right.
+keys: [event_id]
+partition_by: [competition_id]
+zorder_by: [match_id, player_id]
+columns:
+  event_id:       {type: string,  doc: StatsBomb event UUID}
+  match_id:       {type: int64}
+  competition_id: {type: int64}
+  period:         {type: int64,   doc: "1-2 regular, 3-4 extra time, 5 penalty shoot-out"}
+  minute:         {type: int64}
+  second:         {type: int64}
+  team:           {type: string}
+  player_id:      {type: int64}
+  player:         {type: string}
+  position:       {type: string}
+  x:              {type: float64, doc: Shot location x (0-120)}
+  y:              {type: float64, doc: Shot location y (0-80)}
+  xg:             {type: float64, doc: StatsBomb expected goals of the shot (0-1)}
+  outcome:        {type: string,  doc: "Goal, Saved, Off T, Blocked, Post, Wayward..."}
+  body_part:      {type: string}
+  technique:      {type: string}
+  play_pattern:   {type: string}
+row_checks:
+  - name: xg_between_0_and_1
+    expr: "xg BETWEEN 0 AND 1"
+  - name: location_on_pitch
+    expr: "x BETWEEN 0 AND 120 AND y BETWEEN 0 AND 80"
+  - name: valid_period
+    expr: "period BETWEEN 1 AND 5"
+dataset_checks:
+  - {type: unique, columns: [event_id]}
+  - {type: relationship, columns: [match_id], to: silver.matches}
+  - {type: relationship, columns: [player_id, team], to: silver.players}
+  - {type: not_null, column: player_id, max_ratio: 0.01}
+  - type: accepted_values
+    column: outcome
+    values: [Goal, Saved, Saved Off Target, Saved to Post, Off T, Blocked, Post, Wayward]

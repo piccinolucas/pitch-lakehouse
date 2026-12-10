@@ -1,0 +1,28 @@
+table: silver.fd_matches
+source: bronze.fd_matches
+description: >
+  Fixtures and results from football-data.org, loaded incrementally every day.
+  Updated in place when a match changes status or score (late-arriving data).
+keys: [match_id]
+partition_by: [competition]
+zorder_by: [utc_date]
+columns:
+  match_id:     {type: int64}
+  competition:  {type: string, doc: "football-data.org code, e.g. PD, PL"}
+  season_start: {type: int64,  doc: Year the season starts}
+  utc_date:     {type: timestamp}
+  status:       {type: string}
+  matchday:     {type: int64}
+  home_team:    {type: string}
+  away_team:    {type: string}
+  home_goals:   {type: int64}
+  away_goals:   {type: int64}
+  last_updated: {type: timestamp}
+row_checks:
+  - name: finished_has_score
+    expr: "status <> 'FINISHED' OR (home_goals IS NOT NULL AND away_goals IS NOT NULL)"
+dataset_checks:
+  - {type: unique, columns: [match_id]}
+  - type: accepted_values
+    column: status
+    values: [SCHEDULED, TIMED, IN_PLAY, PAUSED, EXTRA_TIME, PENALTY_SHOOTOUT, FINISHED, SUSPENDED, POSTPONED, CANCELLED, AWARDED]
